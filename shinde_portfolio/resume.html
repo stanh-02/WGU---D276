@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>shinde_resume</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--Headder-->
+
+<style>
+    *{
+        box-sizing: border-box;
+    }
+    header {
+        background-color:darkslategray;
+        padding: 30px;
+        text-align: center;
+        font-size: 35px;
+        color: white;
+    }
+
+    nav {
+        float: left;
+        width: 100%;
+        height: 20px;
+        background: white;
+        padding: 40px;
+        color: black;
+        text-align: center;
+        border:1px solid black;
+    }
+</style>
+
+<header>
+    <h1 style="text-align:center;">Stanley Hinde</h1>
+</header>
+
+<section>
+    <nav>
+        <p>Links to other sections of my portfolio</p>
+        <li><a href="C:\Users\stanh\OneDrive\Documents\School Work\WGU\Third Term\D276 - Web Development Foundations\shinde_portfolio\careergoals.html">Career Goals</a></li>
+        <li><a href="C:\Users\stanh\OneDrive\Documents\School Work\WGU\Third Term\D276 - Web Development Foundations\shinde_portfolio\coverletter.html">Cover Letter</a></li>
+
+    </nav>
+    
+    <article>
+
+        <div id="current-date"></div>
+
+        <script>
+            const today = new Date();
+
+            const options = { year: 'numeric', month: 'long', day: 'numeric' };
+            const formattedDate = today.toLocaleDateString(undefined, options);
+
+            document.getElementById("current-date").textContent = formattedDate;
+
+            console.log("Resume Logs")
+
+        </script>
+
+        <h3>Summary</h3>
+<main>
+    <p>I am a <strong>hardworking</strong> and <em>reliable</em> employee with a diverse skill set, ranging from Help Desk IT to HVAC repair. 
+    I have <br> successfully built multiple computers and resolved various issues for clients. Using repurposed 
+    network equipment and computers I have <br> built a home lab where I further my skills and knowledge outside 
+    of work and school. Using ProxMox to host virtual machines for different tasks, using a firewall to monitor 
+    <br> traffic on my private subnet and developing VLANs to separate VoIP traffic from the rest of my devices. 
+    Overall, I am a quick learner who is eager to kickstart my career in IT. </p>
+
+
+<h3>Quick Look into Future Employee</h3>
+
+
+<p>My name is <span style="color:darkgreen;font-weight:bold">Stanley Hinde</span>, I currently am enrolled in WGU (Western Governors University) to graduate with a 
+    bachelor’s <br> degree in Network Engineering along with many certifications</p>
+
+
+<p>My passion includes learning new skills in all fields of tech with my largest interest being in all things 
+    surrounding <br> networking.  In my spare time I enjoy making rings out of coins, wood, and silverware. I 
+    also enjoy building/painting <br> Warhammer 40K figures with the Orks and Grey Knights being my favorite 
+    armies. I am also very family oriented with planning my future being my number one goal. </p>
+
+    </article>
+</section>
+
+<li><a href="https://github.com/dashboard">Github</a></li>
+
+<hr>
+
+<!--Table is below-->
+
+
+<style>
+    table, th, td {
+        border:1px solid black;
+    }
+</style>
+
+<h3>Reference List</h3>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Phone Number</th>
+        <th>Email</th>
+        <th>Relationship</th>
+    </tr>
+    <tr>
+        <td>Jennifer</td>
+        <td>813-655-5100</td>
+        <td>Jennifer@fakecomany.com</td>
+        <td>Previous Manager</td>
+    </tr>
+    <tr>
+        <td>Grafton</td>
+        <td>904-238-7582</td>
+        <td>Grafton@notfakecompany.com</td>
+        <td>Previous Associate</td>
+    </tr>
+    <tr>
+        <td>Samantha</td>
+        <td>708-852-3497</td>
+        <td>Samantha@realcompany.com</td>
+        <td>Current Manager</td>
+    </tr>
+
+</table>
+
+
+<hr>
+</main>
+
+<footer>
+    <p>footer placeholder</p>
+</footer>
+
+</body>
+</html>
